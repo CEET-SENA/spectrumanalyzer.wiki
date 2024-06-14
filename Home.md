@@ -14,8 +14,5 @@
 
 # Author
 **Luis Felipe Ariza Vesga** (larizav@sena.edu.co)
-
-
-
 # Descripción
-![](https://gics-sennova.com/index.php)
+Esta wiki presenta un proyecto para semilleros del SENA. Este proyecto hace uso del software libre llamado GNURadio y utiliza la USRP b210 para implmentar un analizador de espectro.
