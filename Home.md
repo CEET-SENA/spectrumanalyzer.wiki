@@ -2,7 +2,7 @@
   <tr style="border-collapse: collapse; border: none;">
     <td style="border-collapse: collapse; border: none;">
       <a href="http://www.openairinterface.org/">
-         <img src="uploads/08b391e49ecc4708394801ee7c088813/header_logo.png](https://github.com/CEET-SENA/spectrumanalyzer/assets/172843591/df51ae63-4863-40a0-b18e-1f322eb6f7d8" alt="" border=3 height=50 width=120>
+         <img src="https://github.com/CEET-SENA/spectrumanalyzer/assets/172843591/c4225b60-514d-483d-aec1-66559bcf4329" alt="" border=3 height=50 width=120>
          </img>
       </a>
     </td>
@@ -14,6 +14,7 @@
 
 # Author
 **Luis Felipe Ariza Vesga** (larizav@sena.edu.co)
+
 
 
 # Descripción
